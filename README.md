@@ -2,11 +2,21 @@
 
 # Prince Upadhyay
 
-Imagine you could go back ten years and change one ordinary afternoon. You take a different street on the way home and meet someone you would have walked right past. When you return to today, what do you find waiting for you?
+“You're a day early,” says the stranger at my door. In her hand is tomorrow's newspaper. In the photograph, I'm the one knocking.
 
-That's what I love about time-travel stories like *Back to the Future*. A whole life can turn on a choice that feels too small to remember. I wonder about the other side of that idea, too. How much could change around us while the things that matter stay the same?
+That's what I love about stories like *Back to the Future*. Change one detail and an ordinary scene becomes a question. Which detail would I change to find out what's really going on?
 
-That curiosity follows me into my research. I change one rule in a model, write down what I think will happen, and see what actually happens. When the two disagree, I have something worth understanding.
+## How I came to build SharkByte
+
+I started with a question about judgment. Would a language model judge an answer differently if it had written the answer itself? To study that, I had to keep track of who wrote each answer, what changed in a rewrite, and what I could learn from the difference. Along the way, I built **SharkByte** from scratch: an experimental programming language, a CPU simulator for quantum circuits, and tools for checking the results.
+
+| What I can do with SharkByte | Why I built it this way |
+| --- | --- |
+| ![Sparse simulation](https://img.shields.io/badge/SIMULATE-sparse_states-24595d?style=flat-square) | A circuit can have many possible outcomes but give only some of them a nonzero amplitude. For circuits with that structure, I can store the populated entries and avoid allocating a slot for every possibility. |
+| ![Reference checks](https://img.shields.io/badge/CHECK-every_entry-514277?style=flat-square) | I can compare each stored outcome and its amplitude with a known formula. That lets me catch a wrong entry even when a few sampled answers look right. |
+| ![Replay](https://img.shields.io/badge/REPLAY-across_machines-78452f?style=flat-square) | I can carry a benchmark from one machine to another and compare fingerprints of the output arrays. With a general-purpose language I'd ordinarily have to assemble that checking workflow myself. In SharkByte I can reuse it. |
+
+**What did four billion entries prove?** A 50-qubit system has over a quadrillion possible basis states. For one connected circuit in the GHZ family, I had a formula that told me which entries to expect and what their amplitudes should be. That gave me a way to ask a practical question: could my software handle **4,294,967,296 populated entries** and still check every one of them? I ran the comparison on both Colab and Google Compute Engine. Both runs checked the entries against the formula, and their output fingerprints matched. The milestone is the size of the result I could verify and reproduce for this circuit. Other circuits can require very different amounts of memory. [Benchmark receipts and further milestones](#computing)
 
 ## Navigate
 
