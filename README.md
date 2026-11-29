@@ -1,12 +1,21 @@
-<img src="assets/night-soundings.svg" alt="Prince Upadhyay · Independent researcher in India" width="100%">
+<img src="assets/night-soundings.svg" alt="Reggae Shark. What would still be true in a different future?" width="100%">
 
 # Prince Upadhyay
 
-I write software to check what I can claim. In SharkByte, that meant comparing more than four billion entries with a formula. In my work on odd rings, it meant finding eleven channels that met an error target and ruling out every smaller choice. In Design Lab, it means recording what happened to each item, including the ones that failed.
+I love the moment in *Back to the Future* when one small choice makes the future unfamiliar.  
+I catch myself thinking like a character in that story. If one rule of my world changed, what else would have to change with it?  
+In my research I follow that question until I can write down a prediction, build a test, or find the assumption that gave me the wrong answer.
 
 ## Navigate
 
-[Computing](#computing) · [Mathematics](#mathematics) · [AI evaluation](#ai-evaluation) · [Verification tools](#verification-tools) · [Archives and contact](#archives-and-contact)
+[![Computing](https://img.shields.io/badge/Computing-24595d?style=flat-square)](#computing) [![Mathematics](https://img.shields.io/badge/Mathematics-514277?style=flat-square)](#mathematics) [![Model evaluation](https://img.shields.io/badge/Model%20evaluation-78452f?style=flat-square)](#ai-evaluation) [![Verification](https://img.shields.io/badge/Verification-354f73?style=flat-square)](#verification-tools) [![Archives](https://img.shields.io/badge/Archives-404957?style=flat-square)](#archives-and-contact)
+
+| In my work on | A milestone I can show |
+| --- | --- |
+| Spectral mathematics | On one 99-site ring, I established the minimum for two different tasks. Eleven channels recover the output to the specified tolerance. Recovering both the field and the output takes 25. [Finite certificates](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/tree/917605a1ce5c60191fade07926ebf5dd8d7b5708) |
+| Scientific computing | I checked 4,294,967,296 populated entries of a connected 50-qubit GHZ-family circuit against its closed-form reference. The Colab and Google Cloud runs produced matching array hashes. [Computing receipts](#computing) |
+| Experimental design | I completed 4,000 simulated model fits in Design Lab. In a separate experiment, my Ψ benchmark asks a model to distinguish its own answer from a peer's under anonymized presentation. [Experimental records](#ai-evaluation) |
+| Verification software | I released a signed execution ledger with 42 Lean theorems and a separate policy language whose Ubuntu ARM release passed 70 tests. [Versioned releases](#verification-tools) |
 
 **[Full portfolio and pinned sources](https://github.com/reggaesharkk/Reggae-shark-universe-#the-public-work)** · [CV](https://github.com/reggaesharkk/reggaesharkk/blob/main/CV.md) · [ORCID](https://orcid.org/0009-0002-1170-4487)
 
@@ -38,6 +47,12 @@ I write software to check what I can claim. In SharkByte, that meant comparing m
 | [Navier–Stokes bridge audit](https://github.com/reggaesharkk/navier-stokes-bridge-audit) | Published finite Fourier–Galerkin records for the same initial data across cutoffs **N = 11 through 18**. The M14 recurrence depends on imported bounds. M15 and the passage to continuum regularity remain open. [Evidence timeline](https://github.com/reggaesharkk/navier-stokes-bridge-audit/blob/main/notes/NAVIER_STOKES_EVIDENCE_TIMELINE_2026_11_04.md) |
 | [Riemann bandwidth-one verification](https://github.com/reggaesharkk/riemann-bandwidth1-verification) | Proved a finite-dimensional discrete Loewner band-truncation theorem and certified finite-filter sign counterexamples. The **68.820273%** calculation is conditional. **79.627%** is a finite-model result. [Mathematical status](https://github.com/reggaesharkk/riemann-bandwidth1-verification#current-mathematical-status) |
 | [Riemann frontier audit](https://github.com/reggaesharkk/riemann-bandwidth1-frontier-audit) | Preserved exact-arithmetic replays and selected Lean proofs for individual steps. The **A1294** root predicate, the **WP84** ordinary-prime aggregate, the strict **>79%** simple-zero bound and the Riemann Hypothesis remain open. |
+
+### LRSC field and output certificates
+
+On the 99-site benchmark at threshold 0.08, the post-stencil channel space has rank 41. Eleven channels suffice for output alone. S1 quantifies how that witness loses masked-field accuracy. S2 certifies an exact minimum of 25 channels for both errors at tolerance 0.001, including an independent exclusion of every smaller support. The separate industrial compression study closed with zero incremental primary savings. [Mathematical certificates and research record](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/pull/11)
+
+**LRSC research consolidation — published 29 November 2026.** My [LRSC research archive](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/tree/917605a1ce5c60191fade07926ebf5dd8d7b5708) brings together the Windows and Ubuntu development history, exact rank 41 and finite output-only minimum 11 at the specified benchmark, the joint field/output minimum of 25 among 50 channels, and independent exclusion accounting for 499,744,650,202,436 subsets. The measured synthetic codec comparisons include 50 winning configurations and four highlighted savings from 12.24% to 67.55% against the smallest recorded passing alternatives. The separate industrial studies found zero incremental primary-gate curvature savings. These results remain scoped to their documented hypotheses and benchmarks. [Published research](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank) · [Compression evidence](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/blob/917605a1ce5c60191fade07926ebf5dd8d7b5708/compression/synthetic/wins.csv).
 
 [↑ Back to navigation](#navigate)
 
@@ -74,9 +89,3 @@ The October dossier also records a gradient audit of **100 recurrent networks**.
 [Reggae Shark Universe](https://github.com/reggaesharkk/Reggae-shark-universe-) holds the project map, pinned source revisions and the research dossier for Programs 01–09. The [ten-program executive map](https://github.com/reggaesharkk/Reggae-shark-universe-#executive-map-of-the-ten-research-programs--26-october-2026-snapshot) links the dated milestones to their archival records.
 
 I welcome independent replays, counterexamples and proposals for a stronger test. If you found a discrepancy, send the source revision, the smallest example that shows it and the result you expected. [Email me](mailto:starxshark@gmail.com) · [ORCID](https://orcid.org/0009-0002-1170-4487) · [↑ Back to navigation](#navigate)
-
-### LRSC field and output certificates
-
-On the 99-site benchmark at threshold 0.08, the post-stencil channel space has rank 41. Eleven channels suffice for output alone. S1 quantifies how that witness loses masked-field accuracy. S2 certifies an exact minimum of 25 channels for both errors at tolerance 0.001, including an independent exclusion of every smaller support. The separate industrial compression study closed with zero incremental primary savings. [Mathematical certificates and research record](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/pull/11)
-
-**LRSC research consolidation — published 29 November 2026.** My [LRSC research archive](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/tree/917605a1ce5c60191fade07926ebf5dd8d7b5708) brings together the Windows and Ubuntu development history, exact rank 41 and finite output-only minimum 11 at the specified benchmark, the joint field/output minimum of 25 among 50 channels, and independent exclusion accounting for 499,744,650,202,436 subsets. The measured synthetic codec comparisons include 50 winning configurations and four highlighted savings from 12.24% to 67.55% against the smallest recorded passing alternatives. The separate industrial studies found zero incremental primary-gate curvature savings. These results remain scoped to their documented hypotheses and benchmarks. [Published research](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank) · [Compression evidence](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank/blob/917605a1ce5c60191fade07926ebf5dd8d7b5708/compression/synthetic/wins.csv).
