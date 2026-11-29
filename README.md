@@ -2,9 +2,11 @@
 
 # Prince Upadhyay
 
-I love the moment in *Back to the Future* when one small choice makes the future unfamiliar.  
-I catch myself thinking like a character in that story. If one rule of my world changed, what else would have to change with it?  
-In my research I follow that question until I can write down a prediction, build a test, or find the assumption that gave me the wrong answer.
+Imagine you could go back ten years and change one ordinary afternoon. You take a different street on the way home and meet someone you would have walked right past. When you return to today, what do you find waiting for you?
+
+That's what I love about time-travel stories like *Back to the Future*. A whole life can turn on a choice that feels too small to remember. I wonder about the other side of that idea, too. How much could change around us while the things that matter stay the same?
+
+That curiosity follows me into my research. I change one rule in a model, write down what I think will happen, and see what actually happens. When the two disagree, I have something worth understanding.
 
 ## Navigate
 
