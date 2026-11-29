@@ -12,6 +12,8 @@ I write software to check what I can claim. In SharkByte, that meant comparing m
 
 ## Computing
 
+<img src="assets/replay.svg" alt="Two matching traces illustrate the cross-machine replay." width="100%">
+
 **SharkByte** is my experimental programming language, CPU simulator and verification workspace. Its largest public benchmark checked **4,294,967,296 populated entries** for a connected 50-qubit GHZ-family circuit. Colab and Google Compute Engine each compared the packed entries with a closed-form reference. Their basis and amplitude array hashes matched. [Google Cloud receipt](https://github.com/reggaesharkk/SharkByte/blob/26dae2551b926feae8641bc4bf46c498d03dcc12/evidence/connected-ghz50-gcp/2p32/sharkbyte-ghz50-4b-gcp-receipt.json) · [Colab receipt](https://github.com/reggaesharkk/SharkByte/blob/26dae2551b926feae8641bc4bf46c498d03dcc12/evidence/connected-ghz50-colab/retry-2p32/sharkbyte-connected-ghz50-4294967296-colab.json)
 
 | Milestone | What the record supports |
@@ -26,7 +28,7 @@ I write software to check what I can claim. In SharkByte, that meant comparing m
 
 ## Mathematics
 
-<img src="assets/orbits.svg" alt="" width="100%">
+<img src="assets/ring.svg" alt="" width="100%">
 
 | Project | Mathematical milestone |
 | --- | --- |
