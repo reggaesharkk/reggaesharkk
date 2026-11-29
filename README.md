@@ -1,6 +1,8 @@
-<img src="assets/profile_hero.svg" alt="Prince Upadhyay · Independent researcher in India" width="100%">
+<img src="assets/night-soundings.svg" alt="Prince Upadhyay · Independent researcher in India" width="100%">
 
-I build research software and study what it can establish about a mathematical model, a numerical computation, or an AI experiment. My public work spans 15 specialist repositories. Each milestone below links to the proof, benchmark, release, or audit that defines its scope.
+# Prince Upadhyay
+
+I write software to check what I can claim. In SharkByte, that meant comparing more than four billion entries with a formula. In my work on odd rings, it meant finding eleven channels that met an error target and ruling out every smaller choice. In Design Lab, it means recording what happened to each item, including the ones that failed.
 
 ## Navigate
 
@@ -43,7 +45,7 @@ I build research software and study what it can establish about a mathematical m
 
 | Project | Experiment or audit |
 | --- | --- |
-| [Self-Referential Processing Design Lab](https://github.com/reggaesharkk/self-referential-processing-designlab) | Completed **4,000 simulated model fits** across 500 replicates. Under the prespecified calibration rule, Phase 7 retained the correlated M1 model for a future study. Live confirmatory collection remains paused. |
+| [Self-Referential Processing Design Lab](https://github.com/reggaesharkk/self-referential-processing-designlab) | Completed **4,000 simulated model fits** across 500 replicates. Under the prespecified calibration rule, Phase 7 retained the correlated M1 model for a future study. My v8.6.3 master lock remains paused. In the separate v9 local GPU study, I processed **686 of 1,040 model/item pairs** by 29 November 2026. Of these, 594 completed the pipeline, 73 were skipped and 19 failed closed. [Dated checkpoint ledger](https://github.com/reggaesharkk/self-referential-processing-designlab/blob/5dbc30aa46d1edc2d137c67393785fa021a4d136/research/v9_0_prospective/provenance_2026_11_26/run_count_summary.json) |
 | [Ψ Self-Modeling Benchmark](https://github.com/reggaesharkk/psi-self-modeling-benchmark) | Built a deterministic, two-choice self-versus-peer diagnostic with anonymized presentation, matched controls, style controls and a **50% chance baseline**. The v4 record is pre-confirmatory. |
 | [STRENGTH-B3 Interceptor Core](https://github.com/reggaesharkk/STRENGTH-B3-Interceptor-Core) | Published a correction record withdrawing the earlier H4 performance, hardware-validation and firewall claims. It identifies the training, holdout and deployment evidence a future evaluation would require. |
 | [Strength Intent · Lean](https://github.com/reggaesharkk/strength-intent-ns-lean) | Implemented a small recurrent forward step in Python/NumPy and C++. A separate Lean file proves two elementary inequalities under stated assumptions. H4 predictive value remains open. |
