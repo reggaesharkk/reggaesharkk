@@ -2,7 +2,7 @@
 
 # Prince Upadhyay
 
-“You're a day early,” says the stranger at my door. In her hand is tomorrow's newspaper. In the photograph, I'm the one knocking.
+“You’re a day early,” says my future self at the door, holding tomorrow’s newspaper. In the photograph, I’m the one knocking.
 
 That's what I love about stories like *Back to the Future*. Change one detail and an ordinary scene becomes a question. Which detail would I change to find out what's really going on?
 
