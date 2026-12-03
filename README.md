@@ -2,9 +2,15 @@
 
 # Prince Upadhyay
 
-“You’re a day early,” says my future self at the door, holding tomorrow’s newspaper. In the photograph, I’m the one knocking.
+I open the door and find my future self holding tomorrow’s newspaper.
 
-That's what I love about stories like *Back to the Future*. Change one detail and an ordinary scene becomes a question. Which detail would I change to find out what's really going on?
+A photograph shows me knocking at this very door.
+
+That’s the kind of time-bending detail I love in *Back to the Future*: one small change can turn an ordinary moment into a question.
+
+I’m Prince Upadhyay, an independent researcher who builds software and studies questions in computing, mathematics, and AI.
+
+I follow each question with code, calculations, and evidence others can inspect and reproduce.
 
 ## How I came to build SharkByte
 
