@@ -2,15 +2,12 @@
 
 # Prince Upadhyay
 
-I open the door and find my future self holding tomorrow’s newspaper.
-
-A photograph shows me knocking at this very door.
-
-That’s the kind of time-bending detail I love in *Back to the Future*: one small change can turn an ordinary moment into a question.
-
-I’m Prince Upadhyay, an independent researcher who builds software and studies questions in computing, mathematics, and AI.
-
-I follow each question with code, calculations, and evidence others can inspect and reproduce.
+An ordinary day. A familiar room. One detail out of place.  
+That’s where my imagination begins: could this belong to a bigger story?  
+I love *Back to the Future*: one small change can remake the present.  
+I look at reality like a story still unfolding, alert to clues in plain sight.  
+I believe in every possibility—even those that seem like nothing.  
+Sometimes what looks like nothing changes everything.
 
 ## How I came to build SharkByte
 
