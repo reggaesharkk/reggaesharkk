@@ -2,22 +2,6 @@
 
 **Independent researcher in India · Creator of SharkByte · Mathematics, formal verification and computational systems**
 
-[![NVIDIA CCCL PR 9679](https://img.shields.io/badge/NVIDIA-CCCL%20%239679-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/cccl/pull/9679)
-[![Microsoft Power Fx PR 3121](https://img.shields.io/badge/Microsoft-Power%20Fx%20%233121-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://github.com/microsoft/Power-Fx/pull/3121)
-[![Google Anneal PR 1130](https://img.shields.io/badge/Google-Anneal%20%231130-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://github.com/google/anneal/pull/1130)
-[![AWS Cedar issue 1113](https://img.shields.io/badge/AWS-Cedar%20%231113-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://github.com/cedar-policy/cedar-spec/issues/1113)
-
-## Featured upstream contributions
-
-| Project | My contribution | Evidence & status |
-| --- | --- | --- |
-| **NVIDIA · CCCL** | Investigated an integer-overflow optimization across six NVIDIA GPU architectures. Proposed a focused, 10-line unsigned 16-bit C++ alternative that retains the measured code-generation improvement on SM75/80/86/90 without inline PTX. | [PR #9679](https://github.com/NVIDIA/cccl/pull/9679) · [My CUDA 13.5.1 results and patch](https://github.com/NVIDIA/cccl/pull/9679#issuecomment-7925203510) · [Maintainer response](https://github.com/NVIDIA/cccl/pull/9679#issuecomment-7924160694). Contribution to an existing PR; under discussion. |
-| **Microsoft · Power Fx** | Fixed mixed Decimal/Float matching in the `Switch` interpreter while preserving exact Decimal comparison and lazy evaluation. The twelve targeted regression checks went from 10 failures and 2 passes to 12 passes. | [PR #3121](https://github.com/microsoft/Power-Fx/pull/3121) · [Commit](https://github.com/reggaesharkk/Power-Fx/commit/43e3c9fb77ef22389c7ea22442d43f39df7ba3bc). Open; full CI and review pending. |
-| **Google · Anneal** | Fixed a false refusal in proof-origin auditing by using explicit `List.foldr` equations without changing the verifier policy. On ARM64 WSL2 targeting x86-64, the original reproducer failed before the change and verified afterward. The patched run replayed **3,553 kernel declarations**, with zero sorry, only `propext`, no taint and sandboxing intact. | [PR #1130](https://github.com/google/anneal/pull/1130) · [End-to-end replay](https://github.com/google/anneal/pull/1130#issuecomment-7942535414). Google CLA passed; ready for review; full CI pending. |
-| **AWS · Cedar** | Developed the requested CST-to-AST translation-error exactness theorem and its converse equivalence with the existing completeness theorem. Clean Lean 4.36.0 build and lint passed on x86-64 Linux and ARM64 WSL2 (1,037 and 1,038 build jobs). Both theorem roots have only `propext`, `Classical.choice` and `Quot.sound`; no sorry. | [Issue #1113](https://github.com/cedar-policy/cedar-spec/issues/1113) · [My contribution discussion](https://github.com/cedar-policy/cedar-spec/issues/1113#issuecomment-7945640444). Proof prepared; awaiting maintainer guidance on [parser PR #1109](https://github.com/cedar-policy/cedar-spec/pull/1109) before submitting a PR. |
-
-*Status as of 22 December 2026: the three linked PRs are open and unmerged; the Cedar theorem is a proposed contribution to an open issue, not a submitted PR. NVIDIA #9679 was opened by another contributor; my work is the independent investigation and proposed alternative. These links document contributions, not company employment, endorsement or accepted upstream releases.*
-
 [Research portfolio](https://github.com/reggaesharkk/Reggae-shark-universe-) · [SharkByte](https://github.com/reggaesharkk/SharkByte) · [CV](CV.md) · [ORCID](https://orcid.org/0009-0002-1170-4487) · [All public repositories](https://github.com/reggaesharkk?tab=repositories)
 
 <img src="assets/night-soundings.svg" alt="Reggae Shark. What would still be true in a different future?" width="100%">
@@ -28,7 +12,7 @@ I study how systems learn about themselves, how much information can be reconstr
 
 **I want to build things that don't require people to take my word for them.** If a result is right, its evidence should survive an independent check. If it is wrong, the failure should remain part of the record.
 
-[Computing](#computing--sharkbyte) · [Mathematics](#mathematics-and-physics) · [Information](#information-and-self-modeling) · [AI evaluation](#ai-evaluation) · [Verification](#verification-and-authority) · [Archives](#archives-and-contact)
+[Computing](#computing--sharkbyte) · [Upstream work](#selected-upstream-contributions-and-proposed-fixes) · [Mathematics](#mathematics-and-physics) · [Information](#information-and-self-modeling) · [AI evaluation](#ai-evaluation) · [Verification](#verification-and-authority) · [Archives](#archives-and-contact)
 
 ## Computing · SharkByte
 
@@ -53,6 +37,26 @@ The public SharkByte Certify trial summary records 74 Lean modules rebuilt on tw
 **Scope:** the GHZ results are structured CPU experiments, not arbitrary dense quantum simulation. The Rust certificates and reference theorem are draft research, not capabilities merged into the released language. General executable refinement, authenticated execution, ARM64 native Certify deployment and strict containment remain unresolved. Historical [Gate 4c](https://github.com/reggaesharkk/SharkByte/pull/39) is **FAIL**. I do not claim universal superiority over existing simulators.
 
 [All benchmarks, notebooks, methods and limitations](https://github.com/reggaesharkk/SharkByte#verified-achievements--google-cloud-colab-and-local-systems)
+
+## Selected upstream contributions and proposed fixes
+
+[![NVIDIA CCCL PR 9679](https://img.shields.io/badge/NVIDIA-CCCL%20%239679-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/cccl/pull/9679)
+[![Microsoft Power Fx PR 3121](https://img.shields.io/badge/Microsoft-Power%20Fx%20%233121-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://github.com/microsoft/Power-Fx/pull/3121)
+[![Google Anneal PR 1130](https://img.shields.io/badge/Google-Anneal%20%231130-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://github.com/google/anneal/pull/1130)
+[![AWS Cedar issue 1113](https://img.shields.io/badge/AWS-Cedar%20%231113-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://github.com/cedar-policy/cedar-spec/issues/1113)
+[![Lean 4 issue 17317](https://img.shields.io/badge/Lean%204-Exponentiation%20%2317317-334155?style=for-the-badge)](https://github.com/leanprover/lean4/issues/17317#issuecomment-8005637431)
+[![OpenXLA StableHLO issue 2919](https://img.shields.io/badge/OpenXLA-StableHLO%20%232919-4285F4?style=for-the-badge)](https://github.com/openxla/stablehlo/issues/2919#issuecomment-8045299573)
+
+| Project | My contribution | Evidence & status |
+| --- | --- | --- |
+| **NVIDIA · CCCL** | Investigated an integer-overflow optimization across six NVIDIA GPU architectures. Proposed a focused, 10-line unsigned 16-bit C++ alternative that retains the measured code-generation improvement on SM75/80/86/90 without inline PTX. | [PR #9679](https://github.com/NVIDIA/cccl/pull/9679) · [My CUDA 13.5.1 results and patch](https://github.com/NVIDIA/cccl/pull/9679#issuecomment-7925203510) · [Maintainer response](https://github.com/NVIDIA/cccl/pull/9679#issuecomment-7924160694). Contribution to an existing PR; under discussion. |
+| **Microsoft · Power Fx** | Fixed mixed Decimal/Float matching in the `Switch` interpreter while preserving exact Decimal comparison and lazy evaluation. The twelve targeted regression checks went from 10 failures and 2 passes to 12 passes. | [PR #3121](https://github.com/microsoft/Power-Fx/pull/3121) · [Commit](https://github.com/reggaesharkk/Power-Fx/commit/43e3c9fb77ef22389c7ea22442d43f39df7ba3bc). Open; full CI and review pending. |
+| **Google · Anneal** | Fixed a false refusal in proof-origin auditing by using explicit `List.foldr` equations without changing the verifier policy. On ARM64 WSL2 targeting x86-64, the original reproducer failed before the change and verified afterward. The patched run replayed **3,553 kernel declarations**, with zero sorry, only `propext`, no taint and sandboxing intact. | [PR #1130](https://github.com/google/anneal/pull/1130) · [End-to-end replay](https://github.com/google/anneal/pull/1130#issuecomment-7942535414). Google CLA passed; ready for review; full CI pending. |
+| **AWS · Cedar** | Developed the requested CST-to-AST translation-error exactness theorem and its converse equivalence with the existing completeness theorem. Clean Lean 4.36.0 build and lint passed on x86-64 Linux and ARM64 WSL2 (1,037 and 1,038 build jobs). Both theorem roots have only `propext`, `Classical.choice` and `Quot.sound`; no sorry. | [Issue #1113](https://github.com/cedar-policy/cedar-spec/issues/1113) · [My contribution discussion](https://github.com/cedar-policy/cedar-spec/issues/1113#issuecomment-7945640444). Proof prepared; awaiting maintainer guidance on [parser PR #1109](https://github.com/cedar-policy/cedar-spec/pull/1109) before submitting a PR. |
+| **Lean 4 · Exponentiation resource guard** | Developed an opt-in, conservative result-size budget for integer and rational powers, preserving the legacy default. Native compiler builds and **39/39 targeted tests** passed; Mathlib completed **19,617 jobs** under unchanged defaults. The five remaining full-suite failures reproduced on an unpatched build. The nonzero-budget Mathlib migration and policy trade-offs are reported separately. | [Issue #17317](https://github.com/leanprover/lean4/issues/17317) · [My implementation and compatibility evidence](https://github.com/leanprover/lean4/issues/17317#issuecomment-8005637431). Candidate offered in discussion; no upstream PR or merge. |
+| **OpenXLA · StableHLO / JAX** | Reproduced an ordered-reduction failure even for a single axis on a physical NVIDIA Tesla T4. Candidate compiler repairs preserve logical leaf order for the tested noncommutative reducers, including long vectors, transposed, multi-output and variadic cases. Broad replay improved from **20/26 to 26/26** passing families and **40/624 to 0/624** incorrect trials; **179/179 related native test targets** passed. | [StableHLO #2919](https://github.com/openxla/stablehlo/issues/2919) · [My reproducer and T4 results](https://github.com/openxla/stablehlo/issues/2919#issuecomment-8045299573) · [JAX #36011](https://github.com/jax-ml/jax/issues/36011). Scoped repair offered; no upstream PR or merge. |
+
+*Status as of 25 December 2026: all three linked PRs are open and unmerged. NVIDIA #9679 was opened by another contributor; my contribution is the independent investigation and proposed alternative. Cedar, Lean 4 and OpenXLA are proposed contributions discussed on open issues, not submitted PRs. Links document research and contributions, not company employment, endorsement or upstream acceptance. The OpenXLA and Lean candidate results remain limited to their declared test scopes.*
 
 ## Mathematics and physics
 
@@ -141,4 +145,4 @@ I welcome independent replays, counterexamples and stronger tests. If you find a
 
 [Email](mailto:starxshark@gmail.com) · [ORCID](https://orcid.org/0009-0002-1170-4487) · [CV](CV.md) · [All repositories](https://github.com/reggaesharkk?tab=repositories)
 
-*Public research snapshot: 22 December 2026. This profile reports public evidence only; ongoing unpublished research, private implementation details and unreleased claims are not included.*
+*Public research snapshot: 25 December 2026. This profile reports public evidence only; ongoing unpublished research, private implementation details and unreleased claims are not included.*
