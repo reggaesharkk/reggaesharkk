@@ -12,7 +12,7 @@ I study how systems learn about themselves, how much information can be reconstr
 
 **I want to build things that don't require people to take my word for them.** If a result is right, its evidence should survive an independent check. If it is wrong, the failure should remain part of the record.
 
-[Computing](#computing--sharkbyte) · [Upstream work](#selected-upstream-contributions-and-proposed-fixes) · [Mathematics](#mathematics-and-physics) · [Information](#information-and-self-modeling) · [AI evaluation](#ai-evaluation) · [Verification](#verification-and-authority) · [Archives](#archives-and-contact)
+[Computing](#computing--sharkbyte) · [Upstream work](#selected-upstream-contributions-and-proposed-fixes) · [Mathematics](#mathematics-and-physics) · [Information](#information-and-self-modeling) · [AI evaluation](#ai-evaluation) · [Verification](#verification-and-authority) · [Repository register](#full-repository-register--29-december-2026) · [Archives](#archives-and-contact)
 
 ## Computing · SharkByte
 
@@ -141,6 +141,67 @@ I build verification systems that keep mathematical validity, input binding, aut
 
 A signature establishes integrity and signer binding under the appropriate key assumptions; it does not by itself establish genuine execution or mathematical correctness. A successful test checks a case, and a theorem proves exactly its statement under its hypotheses.
 
+## Full repository register · 29 December 2026
+
+The following register covers **all 33 repositories currently visible in my connected GitHub account inventory**: **21 public and 12 private**. Work in external upstream repositories is described separately in [Selected upstream contributions](#selected-upstream-contributions-and-proposed-fixes). This is a current account inventory, not a claim to recover deleted, renamed or inaccessible historical repositories.
+
+Private repository names are disclosed here intentionally, but private repositories remain private. Private rows are **not linked**. The summary is deliberately limited to project purpose and broad status; it does not expose private source, internal files, evidence archives, credentials, unreleased implementation details or private branches.
+
+### Computing, languages and verifiable execution
+
+| Repository | Visibility | Scope |
+| --- | --- | --- |
+| [SharkByte](https://github.com/reggaesharkk/SharkByte) | Public | My experimental programming language, VM, Studio, circuit-simulation and numerical-verification environment. Its public record separates tested capabilities from research prototypes and unresolved assurance boundaries. |
+| `SharkByte-Certify` | Private | Contract-based verification infrastructure for checking results against the requests that produced them. Work includes exact arithmetic and quantum certificate checking, cross-architecture proof rebuilds and a pinned native-verifier trial; broader correspondence and containment questions remain open. |
+| [SharkLang v2.4.2](https://github.com/reggaesharkk/sharklang-v2.4.2-release) | Public | Approval-gated policy language, compiler and runtime, with signed examples and Lean-backed certificate work. |
+| [SharkLang Evidence Desk](https://github.com/reggaesharkk/sharklang-evidence-desk) | Public | Local archive-inspection utility for manifests, hashes, unsafe paths and selected credential patterns; inspection is kept separate from extraction or execution. |
+| [The Reggae Shark Protocol](https://github.com/reggaesharkk/The-Reggae-Shark-Protocol) | Public | Signed-ledger gateway and request lifecycle with isolated signing and a versioned formal/release record. |
+| [IntentSeal](https://github.com/reggaesharkk/intentseal) | Public | Verifiable research-kernel and mediated-action lineage work, including certificate-bound promotion and dual-seal records. |
+| `claimcheck` | Private | Receipts for claims made by software agents. It checks claims against Git changes and recorded command evidence, with optional replay; its verdicts distinguish confirmed, recorded, partial, stale, asserted and contradicted claims. The 0.4 regression-proof checker work was merged in the private repository. |
+| `SharkPilot` | Private | Private exploratory development workspace. Its repository currently has no substantive public project description, so I make no broader capability claim here. |
+| [`anneal` working repository](https://github.com/reggaesharkk/anneal) | Public | Working repository associated with my formal-verification research and proposed proof-maintenance contribution to Google's Anneal project. |
+| [`Power-Fx` working repository](https://github.com/reggaesharkk/Power-Fx) | Public | Working repository associated with my mixed-numeric `Switch` interpreter change proposed to Microsoft Power Fx. |
+| [Profile README repository](https://github.com/reggaesharkk/reggaesharkk) | Public | This profile and its portfolio documentation. |
+| [Personal website source](https://github.com/reggaesharkk/reggaesharkk.github.io) | Public | Source for my personal research website. |
+
+### Mathematics, physics and information
+
+| Repository | Visibility | Scope |
+| --- | --- | --- |
+| [Physics v1.5 · Dynamical Sector](https://github.com/reggaesharkk/physics-v1-dynamical-sector) | Public | Computer-assisted nonlinear dynamics, periodic-orbit classification, continuation, control bounds and formal-recovery work. Global and theorem-boundary limitations are recorded with the results. |
+| [Theory of Bounded Existence](https://github.com/reggaesharkk/theory-of-bounded-existence) | Public | Model-specific nonlinear ODE, boundary and bifurcation analysis, with Lean formalization of selected results. |
+| [Navier–Stokes Bridge Audit](https://github.com/reggaesharkk/navier-stokes-bridge-audit) | Public | Finite Fourier–Galerkin certificates and audits of the steps needed to connect finite-dimensional calculations to continuum conclusions. No global regularity or blow-up proof is claimed. |
+| [LRSC · Odd-Ring Spectral Rank](https://github.com/reggaesharkk/lrsc-odd-ring-spectral-rank) | Public | Exact spectral-rank, subset-optimization and finite approximation certificates, alongside numerical compression experiments and their limits. |
+| [Riemann Bandwidth-One Verification](https://github.com/reggaesharkk/riemann-bandwidth1-verification) | Public | Finite-matrix and bandwidth-one Weil-form research, exact arithmetic and selected Lean verification. The strict greater-than-79% simple critical-line-zero target remains open. |
+| [Riemann Bandwidth-One Frontier Audit](https://github.com/reggaesharkk/riemann-bandwidth1-frontier-audit) | Public | Independent audit of finite certificates and proof bridges in the same programme. The Riemann Hypothesis is not proved. |
+| [The Theory of Me](https://github.com/reggaesharkk/the-theory-of-thinking-me) | Public | Preprint and formal/computational work on self-modeling, emergence, finite observation and limits of recursive reconstruction. The published v0.1 preprint is not peer reviewed. |
+| `bounded-information-research` | Private | Research on information storage versus discovery, finite observation, reset/transition costs, resource accounting and exact strategy bounds. Private working evidence and formalization details are not reproduced here. |
+| `geometry-of-perspective` | Private | Research on bounded observers, collective information, adaptive discovery, observational equivalence and recursive closure. Its current private checkpoint records 29 exploratory experiments, 7,050 computational checks and 26 formal theorem roots; the complete independent audit of all exploratory experiments remains open. |
+| `matsya-time-was-born` — MATSYA / TRIKĀLA | Private | My central integration programme connecting Ramanujan-inspired mathematical exploration, arithmetic structure, information and discovery limits, formal verification, and SharkByte as an executable foundation. Its versioned research sequence has advanced through MATSYA V68; this is an ongoing private programme, not a claim that every research direction is complete or peer reviewed. |
+| [Reggae Shark Universe](https://github.com/reggaesharkk/Reggae-shark-universe-) | Public | Public directory and dated map connecting research programmes, repositories, manuscripts and evidence snapshots. |
+
+### AI evaluation, agency and retention
+
+| Repository | Visibility | Scope |
+| --- | --- | --- |
+| [Ψ Self-Modeling Benchmark](https://github.com/reggaesharkk/psi-self-modeling-benchmark) | Public | Controlled evaluations of self-modeling-related behaviours, with matched traces, counterbalancing and explicit limits on interpretation. It is not a consciousness test. |
+| [Self-Referential Processing Design Lab](https://github.com/reggaesharkk/self-referential-processing-designlab) | Public | Experimental design and evaluation of model-generated text under controlled style and processing conditions, including recorded failures and prospective-study boundaries. |
+| `strength-interventional-retention-profile` | Private | STRENGTH intervention/retention research. The current v1.2 record supports an engineering/reproducibility result and exploratory predictive findings; the confirmatory H4 claim remains **OPEN**, with cross-platform differences preserved rather than dismissed. |
+| [STRENGTH-B3 Interceptor Core](https://github.com/reggaesharkk/STRENGTH-B3-Interceptor-Core) | Public | Public record of claim withdrawals and requirements for future hardware, performance and firewall validation. |
+| [Strength Intent · Lean](https://github.com/reggaesharkk/strength-intent-ns-lean) | Public | Recurrent forward-step implementation and selected elementary Lean inequalities under explicit assumptions; predictive value remains open. |
+
+### Private upstream-review and verification workspaces
+
+These repositories preserve issue-specific investigations and reproducibility material. They are not upstream projects, do not imply endorsement by the upstream maintainers, and are not evidence that a proposed change has been accepted.
+
+| Repository | Visibility | Scope |
+| --- | --- | --- |
+| `cedar-spec-issue-1113-review` | Private | Working review package for Cedar formalization and translation-error exactness research. The proof work is distinct from upstream acceptance or merge. |
+| `lean-exponentiation-resource-review` | Private | Research package for a conservative, opt-in result-size budget for exponentiation, compatibility tests and resource-policy analysis. |
+| `openxla-reduction-order-review` | Private | Reproduction and candidate-repair work on ordered reductions and noncommutative reducer semantics in the OpenXLA/StableHLO ecosystem. |
+| `hexagon-hvx-int-to-fp-review` | Private | Independent verification package for an HVX integer-to-floating-point rounding-carry issue and candidate repair. The recorded emulator evidence is not physical Hexagon hardware validation. |
+| `llvm-uitofp-signed-zero-review` | Private | Strict floating-point investigation of unsigned integer vector conversion and negative zero on x86, with a candidate correction and formal model. |
+
 ## Archives and contact
 
 [**Reggae Shark Universe**](https://github.com/reggaesharkk/Reggae-shark-universe-) is my public research directory with dated milestones and pinned source revisions. For the full evidence history, see the [research dossier and executive map](https://github.com/reggaesharkk/Reggae-shark-universe-#executive-map-of-the-ten-research-programs--26-october-2026-snapshot) and each specialist repository. Rights and licenses are project-specific.
@@ -149,4 +210,4 @@ I welcome independent replays, counterexamples and stronger tests. If you find a
 
 [Email](mailto:starxshark@gmail.com) · [ORCID](https://orcid.org/0009-0002-1170-4487) · [CV](CV.md) · [All repositories](https://github.com/reggaesharkk?tab=repositories)
 
-*Public research snapshot: 25 December 2026. This profile reports public evidence only; ongoing unpublished research, private implementation details and unreleased claims are not included.*
+*Portfolio snapshot: 29 December 2026. Public links point to public repositories and published material. Private repository names and short, high-level descriptions are intentionally disclosed in the register by choice; the repositories remain private. No private source code, raw evidence packages, credentials, internal branches or unreleased technical specifications are published here. Each result remains limited to its cited evidence, assumptions and stated status.*
